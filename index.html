@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Teachers’ Day 💐</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Great+Vibes&display=swap');
+
+  * { box-sizing: border-box; }
+
+  :root {
+    --primary-1: #ba68c8;
+    --primary-2: #8e24aa;
+    --accent-1: #f48fb1;
+    --text: #333;
+    --card-bg: #ffffff;
+    --shadow-sm: 0 6px 15px rgba(0,0,0,0.10);
+    --shadow-md: 0 10px 25px rgba(0,0,0,0.15);
+    --shadow-lg: 0 20px 45px rgba(0,0,0,0.18);
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+
+    /* Animated soft gradient background */
+    background: radial-gradient(1200px 800px at 10% 10%, #fde7f2 0%, transparent 60%),
+                radial-gradient(1000px 700px at 90% 20%, #f1e6fb 0%, transparent 60%),
+                radial-gradient(1000px 800px at 20% 90%, #efe3ff 0%, transparent 60%),
+                linear-gradient(135deg, #fbeaf1, #f3e5f5, #ede7f6, #f8d5e5);
+    background-size: 300% 300%;
+    animation: gradientShift 18s ease infinite;
+  }
+
+  /* Soft decorative pattern overlay */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-image:
+      radial-gradient(30% 40% at 10% 15%, rgba(244,143,177,0.16), transparent 60%),
+      radial-gradient(25% 35% at 85% 12%, rgba(186,104,200,0.14), transparent 60%),
+      radial-gradient(30% 35% at 15% 85%, rgba(142,36,170,0.10), transparent 60%),
+      radial-gradient(22% 28% at 90% 80%, rgba(233,30,99,0.10), transparent 60%),
+      linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+    mix-blend-mode: soft-light;
+    opacity: 0.45;
+  }
+
+  /* Subtle noise layer */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 2px),
+                repeating-linear-gradient(90deg, rgba(0,0,0,0.012) 0, rgba(0,0,0,0.012) 1px, transparent 1px, transparent 2px);
+    opacity: 0.45;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  header {
+    text-align: center;
+    padding: 48px 20px;
+    background: linear-gradient(120deg, var(--primary-1), var(--accent-1));
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Subtle animated highlight sweep */
+  header::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -20%;
+    width: 60%;
+    height: 200%;
+    background: radial-gradient(ellipse at center, rgba(255,255,255,0.25), transparent 60%);
+    transform: rotate(20deg);
+    animation: sweep 9s ease-in-out infinite;
+  }
+
+  @keyframes sweep {
+    0%, 100% { transform: translateX(-20%) rotate(20deg); opacity: 0.3; }
+    50% { transform: translateX(90%) rotate(20deg); opacity: 0.45; }
+  }
+
+  header::after {
+    content: "🌸";
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 40px;
+    opacity: 0.8;
+    filter: drop-shadow(0 6px 10px rgba(0,0,0,0.15));
+  }
+
+  header h1 {
+    font-size: 2.6em;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    background: linear-gradient(92deg, #ffffff 0%, #efe5ff 28%, #e6cffb 52%, #ffd7e6 78%, #fff0f6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    background-size: 200% 200%;
+    animation: titleGradientShift 10s ease-in-out infinite;
+  }
+
+  @keyframes titleGradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    header h1 { animation: none; }
+  }
+
+  header p {
+    font-size: 1.15em;
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  /* Header attribution pill */
+  .header-attrib {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 0.9em;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.08));
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(6px) saturate(1.1);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+    white-space: nowrap;
+  }
+  .header-attrib .signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.25em;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    transform: translateY(1px);
+    text-shadow: 0 2px 6px rgba(0,0,0,0.18);
+  }
+
+  /* Wave divider below header */
+  .wave-divider {
+    line-height: 0;
+  }
+  .wave-divider svg {
+    display: block;
+    width: 100%;
+    height: 64px;
+    filter: drop-shadow(0 -2px 8px rgba(0,0,0,0.10));
+  }
+
+  .teachers-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    padding: 56px min(10%, 64px);
+  }
+
+  .teacher-card {
+    background: linear-gradient(180deg, #ffffff, #fcf7ff);
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    border: 1px solid rgba(186,104,200,0.12);
+    backdrop-filter: saturate(1.05);
+  }
+
+  .teacher-card:hover {
+    transform: translateY(-10px) scale(1.01);
+    box-shadow: var(--shadow-md);
+  }
+
+  .teacher-card:active {
+    transform: translateY(-4px) scale(0.995);
+  }
+
+  .teacher-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: #e1bee7;
+    transition: transform 0.5s ease;
+  }
+
+  .teacher-card:hover img {
+    transform: scale(1.04);
+  }
+
+  .teacher-card h3 {
+    margin: 16px 0 8px;
+    color: #6a1b9a;
+    font-weight: 600;
+  }
+
+  .teacher-card button {
+    margin: 0 0 18px 0;
+    background: linear-gradient(135deg, var(--primary-1), var(--accent-1));
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 28px;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    box-shadow: 0 8px 18px rgba(186,104,200,0.35);
+    font-weight: 600;
+  }
+
+  .teacher-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(186,104,200,0.45);
+    filter: brightness(1.05);
+  }
+
+  .teacher-card button:focus-visible {
+    outline: 3px solid rgba(142,36,170,0.45);
+    outline-offset: 2px;
+  }
+
+  /* Reveal on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(.2,.65,.2,1);
+  }
+  .reveal.in-view {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  /* Modal */
+  .modal {
+    display: none;
+    position: fixed;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(2px);
+  }
+
+  .modal-content {
+    background: linear-gradient(180deg, #ffffff, #fdf8ff);
+    border-radius: 16px;
+    padding: 30px;
+    max-width: 640px;
+    width: min(92%, 640px);
+    text-align: center;
+    animation: fadeIn 0.4s ease;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(186,104,200,0.15);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .modal-content h2 {
+    color: var(--primary-2);
+    margin-bottom: 12px;
+  }
+
+  .modal-content p {
+    font-size: 1.05em;
+    line-height: 1.7;
+    color: #444;
+  }
+
+  .close {
+    margin-top: 20px;
+    background: linear-gradient(135deg, var(--primary-2), var(--primary-1));
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 8px 18px rgba(142,36,170,0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .close:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(142,36,170,0.45);
+  }
+
+  footer {
+    background: linear-gradient(0deg, #f3e5f5, #f8f0fb);
+    text-align: center;
+    padding: 34px 16px;
+    font-size: 1.1em;
+    color: #6a1b9a;
+    border-top: 1px solid rgba(186,104,200,0.15);
+  }
+
+  /* Responsive tweaks */
+  @media (max-width: 1100px) {
+    header { padding: 44px 18px; }
+    header h1 { font-size: 2.4em; }
+  }
+
+  @media (max-width: 900px) {
+    header { padding: 40px 16px; }
+    header h1 { font-size: 2.1em; }
+    .teachers-container { padding: 48px min(6%, 40px); gap: 24px; }
+  }
+
+  @media (max-width: 600px) {
+    header { padding: 34px 14px; }
+    header h1 { font-size: 1.8em; }
+    header p { font-size: 1.02em; }
+    .teacher-card img { height: 180px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-attrib">Made with ❤️ by <span class="signature">Shahzaib Mustafa</span> — <strong>9th C</strong></div>
+  <h1>🌹 Happy Teachers’ Day 🌹</h1>
+  <p>
+    “A good teacher is like a candle—it consumes itself to light the way for others.”  
+    <br>Today, I want to thank every teacher who guided me, supported me, and shaped who I am.
+  </p>
+</header>
+
+<!-- Decorative wave divider -->
+<div class="wave-divider" aria-hidden="true">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#ffffff" fill-opacity="1" d="M0,64L48,58.7C96,53,192,43,288,53.3C384,64,480,96,576,106.7C672,117,768,107,864,85.3C960,64,1056,32,1152,26.7C1248,21,1344,43,1392,53.3L1440,64L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path fill="#f8f0fb" fill-opacity="1" d="M0,64L48,80C96,96,192,128,288,122.7C384,117,480,75,576,58.7C672,43,768,53,864,64C960,75,1056,85,1152,85.3C1248,85,1344,75,1392,69.3L1440,64L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+  </svg>
+</div>
+
+<section class="teachers-container" id="teachersContainer"></section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="teacherName" aria-describedby="teacherMessage">
+  <div class="modal-content" id="modalContent">
+    <h2 id="teacherName"></h2>
+    <p id="teacherMessage"></p>
+    <button class="close" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<footer>
+  <p>
+    If I missed any teacher’s name, I sincerely apologize.  
+    Every teacher I’ve met has shaped a part of who I am.  
+    Thank you all for your patience, wisdom, and endless love. ❤️
+  </p>
+  <p style="margin-top:10px;font-size:.95em;color:#7b1fa2;">
+    Made with ❤️ by <strong>Shahzaib Mustafa</strong> — <strong>9th C</strong>
+  </p>
+</footer>
+
+<script>
+const teachers = {
+  "Madam Shamah": `Our principal, our guide, and the light of our school. Madam Shamah ensures that every student not only learns but truly understands. She stands for fairness, care, and leadership. Her ability to notice even the smallest issues and fix them for the betterment of students makes her the best principal we could ever have.`,
+  
+  "Madam Talat": `Madam Talat taught us what true discipline means. Even in 9th class, the reason we sit properly, speak respectfully, and obey our teachers is all because of her. She shaped our manners and built the foundation of our character. Her guidance is something that stays forever.`,
+  
+  "Sir Ahmad": `Our computer teacher — the one who made me fall in love with technology. He motivated me to choose computers instead of biology and taught me that success lies in passion. He encouraged us to compete at DPS, reminding us that trying is more important than winning. This website itself exists because of him.`,
+  
+  "Sir Sami": `The sir who turned English from a subject into an art. His method of rewriting classwork as homework might have seemed hard, but it made us fluent, confident, and professional in English. His impact is permanent — he built our fluency and writing skills like magic.`,
+  
+  "Sir Asif": `He didn’t just teach Islamiat; he made us live it. Every lecture carried a message of moral values, honesty, and kindness. He helped us understand Islam not as a textbook subject but as a way of life. Truly, his classes were the most peaceful and meaningful moments of our week.`,
+  
+  "Sir Basheer (Late)": `Sir Basheer taught with heart. Every lecture felt like it was given by a father to his children. His lessons were not limited to handwriting and Urdu — they were lessons of life, love, and compassion. Though he is not with us anymore, his memory and teachings will never fade.`,
+  
+  "Sir Akif": `Sir Akif focuses not only on studies but on shaping strong, confident, and obedient students. He inspires us to be good human beings, not just good learners. His lessons in self-respect, confidence, and character are priceless gifts.`,
+  
+  "Sir Rai Javed": `He made us understand the beauty of sports. Through cricket and stories, he taught us teamwork, sportsmanship, and discipline. I still remember the lessons he gave in 5th standard — his words still echo in my mind whenever I play or face challenges.`,
+  
+  "Sir Haroon": `A teacher and a brother — that’s what Sir Haroon is. His friendly way of teaching maths made it feel less like a problem and more like fun. The formulas that once scared us became easy under his guidance.`,
+  
+  "Teacher Sadia Noreen": `Mam Sadia made English easy and joyful. Even when syllabus changed and panic spread, she guided us calmly through it. Her lessons didn’t just improve our English — they shaped our personality, manners, and way of speaking professionally.`,
+  
+  "Teacher Nadia": `Mam Nadia’s science classes were unforgettable. She explained everything so clearly that even now, those basics help us in every subject. Her lectures were fun, engaging, and full of learning — truly one of the best teachers ever.`,
+  
+  "Teacher Humaira": `Mathematics feels like a nightmare to many — but not for those taught by Mam Humaira. She turned math into something beautiful and understandable. The reason I consistently score 95+ is because of her unique, patient teaching.`,
+  
+  "Teacher Saima": `Creativity, handwriting, and Urdu fluency — all came from Mam Saima’s classes. She showed us how beautiful Urdu can be. Her way of teaching inspired us to think and write with elegance.`,
+  
+  "Mam Sajda": `Mam Sajda taught one of the hardest subjects — chemistry — with the love of a mother. Her teaching style made every reaction and concept crystal clear. Thanks to her, chemistry now feels simple and enjoyable.`,
+  
+  "Teacher Shazia": `My first teacher — the one who made school feel like home. She made learning magical, and her kindness and patience are unforgettable. She built the base of everything we know today.`,
+  
+  "Teacher Sobia": `Mam Sobia taught us the basics of computers — from input/output to installing games! Those small lessons became the foundation of everything we know about technology today.`
+};
+
+const container = document.getElementById('teachersContainer');
+
+Object.keys(teachers).forEach(name => {
+  const card = document.createElement('div');
+  card.className = 'teacher-card reveal';
+  card.innerHTML = `
+    <img src="https://placehold.co/300x200?text=${encodeURIComponent(name)}" alt="${name}">
+    <h3>${name}</h3>
+    <button onclick="openModal('${name}')">View Wish</button>
+  `;
+  container.appendChild(card);
+});
+
+/* Reveal on scroll */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in-view');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.teacher-card.reveal').forEach(el => io.observe(el));
+
+function openModal(name) {
+  document.getElementById('teacherName').innerText = name;
+  document.getElementById('teacherMessage').innerText = teachers[name];
+  const modal = document.getElementById('modal');
+  modal.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  const modal = document.getElementById('modal');
+  modal.style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+/* Close on backdrop click and Escape */
+document.getElementById('modal').addEventListener('click', (e) => {
+  if (e.target.id === 'modal') closeModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && document.getElementById('modal').style.display === 'flex') {
+    closeModal();
+  }
+});
+</script>
+</body>
+</html>
